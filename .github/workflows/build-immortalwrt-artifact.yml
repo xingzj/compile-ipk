@@ -6,7 +6,7 @@ on:
       target:
         description: "目标平台/架构"
         required: true
-        default: "bcm27xx/bcm2711"
+        default: "ramips/mt7621"
       firmware_version:
         description: "固件版本"
         required: true
@@ -14,7 +14,7 @@ on:
       plugin_source:
         description: "插件源码地址"
         required: true
-        default: "https://github.com/sirpdboy/luci-app-netwizard.git"
+        default: "https://github.com/xingzj/epson-inkjet-printer-escpr.git"
 
 jobs:
   build:
@@ -22,7 +22,7 @@ jobs:
 
     steps:
       - name: 检出代码
-        uses: actions/checkout@v2
+        uses: actions/checkout@v4
 
       - name: 安装依赖
         run: |
