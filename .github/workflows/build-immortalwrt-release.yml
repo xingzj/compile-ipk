@@ -6,7 +6,7 @@ on:
       target:
         description: "目标平台/架构"
         required: true
-        default: "ramips/mt7621"
+        default: 'ramips/mt7621'
       firmware_version:
         description: "固件版本"
         required: true
