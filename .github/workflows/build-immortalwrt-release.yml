@@ -14,7 +14,7 @@ on:
       plugin_source:
         description: "插件源码地址"
         required: true
-        default: "https://github.com/xingzj/epson-inkjet-printer-escpr.git"
+        default: "https://github.com/master-0123/openwrt-printing-packages.git"
 
 jobs:
   build:
@@ -79,6 +79,7 @@ jobs:
         run: |
           ./scripts/feeds update -a
           ./scripts/feeds install -a
+          git clone --depth=1 https://github.com/master-0123/openwrt-printing-packages package/printing-packages         
 
       - name: 检查工作目录
         working-directory: immortalwrt
